@@ -1,108 +1,71 @@
 # GitHub AI Daily Trending Top 5
 
-更新时间：2026-12-03T23:28:40Z
+更新时间：2026-12-04T12:44:05Z
 
 筛选范围：仓库名称或描述包含 AI 相关关键词。关键词：ai, agent, agents, agentic, llm, llms, skill, skills, mcp, model context protocol, chatgpt, openai, claude, gemini, copilot, deepseek, rag, embedding, embeddings, transformer, diffusion, machine learning, ml, deep learning, neural, inference, prompt, prompts。
 
 网页版本：由 GitHub Pages 自动发布。
 
-## 1. [elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)
-
-- 语言：Python
-- Stars：34,409
-- 主题：ai-security, anthropic, application-security, bug-bounty, bugbounty, bugcrowd, claude, claude-code, claude-skills, ethical-hacking, hackerone, offensive-security, pentesting, red-team, security-tools, web-security
-- Star 趋势：
-
-![elementalsouls/Claude-BugHunter Star History](https://api.star-history.com/svg?repos=elementalsouls%2FClaude-BugHunter&type=Date)
-
-- 作用 / 解决的问题：A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
-- 适用场景：
-  - 适合快速评估 GitHub AI 热榜中新出现或重新升温的技术方向，因为该仓库已获得短期社区关注。
-  - 适合团队沉淀可复用 AI 能力的场景，因为 Skill 把提示词、工具和流程封装成可发现、可组合的单元。
-- 架构思想：
-  - 它成为热榜的核心原因通常不是单点功能，而是把模型能力、工具、数据和工作流组织成更容易落地的工程结构。
-  - 当前 Stars 为 34,409，说明它不只是概念验证，还积累了可观的社区验证和传播势能。
-  - 相比只提供单一脚本的仓库，它用 ai-security, anthropic, application-security, bug-bounty, bugbounty, bugcrowd, claude, claude-code, claude-skills, ethical-hacking, hackerone, offensive-security, pentesting, red-team, security-tools, web-security 等 topics 明确了能力边界，更容易被目标用户检索和采用。
-  - 使用 Python 作为主要实现语言，降低了对应生态开发者集成、扩展和二次开发的成本。
-  - 它的稀缺性在于把热门 AI 能力包装成可运行、可组合、可观察的工程入口，而不是停留在论文、提示词或孤立 Demo。
-- 原理 / 实现思路：
-  - A self-contained Claude skill bundle for bug hunting and external red-team work · 85 skills · 16 slash commands · 681 disclosed-report patterns (633 now individually cited & auditable) across 24 core vulnerability classes · enterprise identity + infrastructure...
-  - Think — bb-methodology + redteam-mindset: the 5-phase non-linear workflow, critical-thinking framework, and red-team operator discipline.
-  - Hunt webapps — 58 hunt-* skills curated from 681 disclosed HackerOne reports: per-class detection patterns, payloads, bypass tables, and chain templates.
-  - 以上内容由 GitHub 公开 README 自动摘取和归纳，适合作为快速了解入口，深入实现仍以仓库源码和文档为准。
-
-```mermaid
-flowchart LR
-    User[用户任务] --> Planner[Agent 任务规划]
-    Planner --> Registry[Skill 注册表]
-    Registry --> Select[能力匹配 / 权限校验]
-    Select --> Skill[可复用 Skill]
-    Skill --> Tool[工具 / API / Prompt]
-    Tool --> Observation[执行结果]
-    Observation --> Planner
-    Planner --> Output[最终交付]
-```
-
-## 2. [obra/superpowers](https://github.com/obra/superpowers)
+## 1. [mattpocock/skills](https://github.com/mattpocock/skills)
 
 - 语言：Shell
-- Stars：332,234
-- 主题：ai, brainstorming, coding, obra, sdlc, skills, subagent-driven-development, superpowers
-- Star 趋势：
-
-![obra/superpowers Star History](https://api.star-history.com/svg?repos=obra%2Fsuperpowers&type=Date)
-
-- 作用 / 解决的问题：An agentic skills framework & software development methodology that works.
-- 适用场景：
-  - 适合快速评估 GitHub AI 热榜中新出现或重新升温的技术方向，因为该仓库已获得短期社区关注。
-  - 适合多步骤自动化、工具调用和复杂任务编排场景，因为 Agent 模式能把规划、执行、观察和修正串起来。
-  - 适合团队沉淀可复用 AI 能力的场景，因为 Skill 把提示词、工具和流程封装成可发现、可组合的单元。
-- 架构思想：
-  - 它成为热榜的核心原因通常不是单点功能，而是把模型能力、工具、数据和工作流组织成更容易落地的工程结构。
-  - 当前 Stars 为 332,234，说明它不只是概念验证，还积累了可观的社区验证和传播势能。
-  - 相比只提供单一脚本的仓库，它用 ai, brainstorming, coding, obra, sdlc, skills, subagent-driven-development, superpowers 等 topics 明确了能力边界，更容易被目标用户检索和采用。
-  - 使用 Shell 作为主要实现语言，降低了对应生态开发者集成、扩展和二次开发的成本。
-  - 它的稀缺性在于把热门 AI 能力包装成可运行、可组合、可观察的工程入口，而不是停留在论文、提示词或孤立 Demo。
-- 原理 / 实现思路：
-  - Superpowers is a complete software development methodology for your coding agents, built on top of a set of composable skills and some initial instructions that make sure your agent uses them.
-  - [When Something Goes Wrong](#when-something-goes-wrong)
-  - [Visual companion telemetry](#visual-companion-telemetry)
-  - 以上内容由 GitHub 公开 README 自动摘取和归纳，适合作为快速了解入口，深入实现仍以仓库源码和文档为准。
-
-```mermaid
-flowchart LR
-    User[用户任务] --> Planner[Agent 任务规划]
-    Planner --> Registry[Skill 注册表]
-    Registry --> Select[能力匹配 / 权限校验]
-    Select --> Skill[可复用 Skill]
-    Skill --> Tool[工具 / API / Prompt]
-    Tool --> Observation[执行结果]
-    Observation --> Planner
-    Planner --> Output[最终交付]
-```
-
-## 3. [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)
-
-- 语言：Python
-- Stars：70,516
+- Stars：338,974
 - 主题：未在 GitHub API 中公开 topics
 - Star 趋势：
 
-![HKUDS/CLI-Anything Star History](https://api.star-history.com/svg?repos=HKUDS%2FCLI-Anything&type=Date)
+![mattpocock/skills Star History](https://api.star-history.com/svg?repos=mattpocock%2Fskills&type=Date)
 
-- 作用 / 解决的问题："CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
+- 作用 / 解决的问题：Skills for Real Engineers. Straight from my .agents directory.
+- 适用场景：
+  - 适合快速评估 GitHub AI 热榜中新出现或重新升温的技术方向，因为该仓库已获得短期社区关注。
+  - 适合多步骤自动化、工具调用和复杂任务编排场景，因为 Agent 模式能把规划、执行、观察和修正串起来。
+  - 适合团队沉淀可复用 AI 能力的场景，因为 Skill 把提示词、工具和流程封装成可发现、可组合的单元。
+- 架构思想：
+  - 它成为热榜的核心原因通常不是单点功能，而是把模型能力、工具、数据和工作流组织成更容易落地的工程结构。
+  - 当前 Stars 为 338,974，说明它不只是概念验证，还积累了可观的社区验证和传播势能。
+  - 使用 Shell 作为主要实现语言，降低了对应生态开发者集成、扩展和二次开发的成本。
+  - 它的稀缺性在于把热门 AI 能力包装成可运行、可组合、可观察的工程入口，而不是停留在论文、提示词或孤立 Demo。
+- 原理 / 实现思路：
+  - My agent skills that I use every day to do real engineering - not vibe coding.
+  - Developing real applications is hard. Approaches like GSD, BMAD, and Spec-Kit try to help by owning the process. But while doing so, they take away your control and make bugs in the process hard to resolve.
+  - These skills are designed to be small, easy to adapt, and composable. They work with any model. They're based on decades of engineering experience. Hack around with them. Make them your own. Enjoy.
+  - 以上内容由 GitHub 公开 README 自动摘取和归纳，适合作为快速了解入口，深入实现仍以仓库源码和文档为准。
+
+```mermaid
+flowchart LR
+    User[用户任务] --> Planner[Agent 任务规划]
+    Planner --> Registry[Skill 注册表]
+    Registry --> Select[能力匹配 / 权限校验]
+    Select --> Skill[可复用 Skill]
+    Skill --> Tool[工具 / API / Prompt]
+    Tool --> Observation[执行结果]
+    Observation --> Planner
+    Planner --> Output[最终交付]
+```
+
+## 2. [Infisical/infisical](https://github.com/Infisical/infisical)
+
+- 语言：TypeScript
+- Stars：31,107
+- 主题：acme, agents, ai-agents, certificate-management, devsecops, environment-variables, kubernetes, open-source, pam, pki, postgres, private-ca, privileged-access-management, secret-management, secret-manager, secrets, secrets-management, security, security-tools, vault
+- Star 趋势：
+
+![Infisical/infisical Star History](https://api.star-history.com/svg?repos=Infisical%2Finfisical&type=Date)
+
+- 作用 / 解决的问题：Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
 - 适用场景：
   - 适合快速评估 GitHub AI 热榜中新出现或重新升温的技术方向，因为该仓库已获得短期社区关注。
   - 适合多步骤自动化、工具调用和复杂任务编排场景，因为 Agent 模式能把规划、执行、观察和修正串起来。
 - 架构思想：
   - 它成为热榜的核心原因通常不是单点功能，而是把模型能力、工具、数据和工作流组织成更容易落地的工程结构。
-  - 当前 Stars 为 70,516，说明它不只是概念验证，还积累了可观的社区验证和传播势能。
-  - 使用 Python 作为主要实现语言，降低了对应生态开发者集成、扩展和二次开发的成本。
+  - 当前 Stars 为 31,107，说明它不只是概念验证，还积累了可观的社区验证和传播势能。
+  - 相比只提供单一脚本的仓库，它用 acme, agents, ai-agents, certificate-management, devsecops, environment-variables, kubernetes, open-source, pam, pki, postgres, private-ca, privileged-access-management, secret-management, secret-manager, secrets, secrets-management, security, security-tools, vault 等 topics 明确了能力边界，更容易被目标用户检索和采用。
+  - 使用 TypeScript 作为主要实现语言，降低了对应生态开发者集成、扩展和二次开发的成本。
   - 它的稀缺性在于把热门 AI 能力包装成可运行、可组合、可观察的工程入口，而不是停留在论文、提示词或孤立 Demo。
 - 原理 / 实现思路：
-  - CLI-Anything: Bridging the Gap Between AI Agents and the World's Software</strong><br>
-  - 🎬 [See Demos](#-real-world-demos): Watch AI agents use generated CLIs plus preview, live preview, and trajectory loops to produce real artifacts — CAD builds, 3D scenes, diagrams, gameplay, subtitles, and more.
-  - Thanks to all invaluable efforts from the community! More updates continuously on the way everyday..
+  - We're on a mission to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up.
+  - Centralize your application secrets and configuration across every environment, with versioning, rotation, and leak prevention built in.
+  - Find secrets that were committed to your code, and block commits that add new ones.
   - 以上内容由 GitHub 公开 README 自动摘取和归纳，适合作为快速了解入口，深入实现仍以仓库源码和文档为准。
 
 ```mermaid
@@ -117,68 +80,70 @@ flowchart LR
     Planner --> Deliverable[最终结果]
 ```
 
-## 4. [jingyaogong/minimind](https://github.com/jingyaogong/minimind)
+## 3. [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp)
 
-- 语言：Python
-- Stars：75,269
-- 主题：artificial-intelligence, large-language-model
+- 语言：TypeScript
+- Stars：60,458
+- 主题：browser, chrome, chrome-devtools, debugging, devtools, mcp, mcp-server, puppeteer
 - Star 趋势：
 
-![jingyaogong/minimind Star History](https://api.star-history.com/svg?repos=jingyaogong%2Fminimind&type=Date)
+![ChromeDevTools/chrome-devtools-mcp Star History](https://api.star-history.com/svg?repos=ChromeDevTools%2Fchrome-devtools-mcp&type=Date)
 
-- 作用 / 解决的问题：🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
+- 作用 / 解决的问题：Chrome DevTools for coding agents
 - 适用场景：
   - 适合快速评估 GitHub AI 热榜中新出现或重新升温的技术方向，因为该仓库已获得短期社区关注。
-  - 适合围绕 artificial-intelligence, large-language-model 做技术调研、竞品分析或原型验证，因为仓库主题与当前 AI 热点高度相关。
+  - 适合需要把外部工具、代码库、数据源接入 AI Agent 的场景，因为 MCP 能把能力封装成标准工具接口。
+  - 适合多步骤自动化、工具调用和复杂任务编排场景，因为 Agent 模式能把规划、执行、观察和修正串起来。
 - 架构思想：
   - 它成为热榜的核心原因通常不是单点功能，而是把模型能力、工具、数据和工作流组织成更容易落地的工程结构。
-  - 当前 Stars 为 75,269，说明它不只是概念验证，还积累了可观的社区验证和传播势能。
-  - 相比只提供单一脚本的仓库，它用 artificial-intelligence, large-language-model 等 topics 明确了能力边界，更容易被目标用户检索和采用。
-  - 使用 Python 作为主要实现语言，降低了对应生态开发者集成、扩展和二次开发的成本。
+  - 当前 Stars 为 60,458，说明它不只是概念验证，还积累了可观的社区验证和传播势能。
+  - 相比只提供单一脚本的仓库，它用 browser, chrome, chrome-devtools, debugging, devtools, mcp, mcp-server, puppeteer 等 topics 明确了能力边界，更容易被目标用户检索和采用。
+  - 使用 TypeScript 作为主要实现语言，降低了对应生态开发者集成、扩展和二次开发的成本。
   - 它的稀缺性在于把热门 AI 能力包装成可运行、可组合、可观察的工程入口，而不是停留在论文、提示词或孤立 Demo。
 - 原理 / 实现思路：
-  - 此开源项目旨在完全从 0 开始，仅用 3 块钱成本与 2 小时训练时间，即可训练出规模约为 64M 的超小语言模型 MiniMind。
-  - 项目同时开源了大模型的极简结构与完整训练链路，覆盖 MoE、数据清洗、预训练（Pretrain）、监督微调（SFT）、LoRA、RLHF（DPO）、RLAIF（PPO / GRPO / CISPO）、Tool Use、Agentic RL、自适应思考与模型蒸馏等全过程代码。
-  - 项目所有核心算法代码均从 0 使用 PyTorch 原生实现，不依赖第三方库提供的高层抽象接口。
+  - Chrome DevTools for agents (chrome-devtools-mcp) lets your coding agent (such as Antigravity, Claude, Cursor or Copilot)
+  - control and inspect a live Chrome browser. It is available as a
+  - Model-Context-Protocol (MCP) server and as a [CLI][cli]. Both give your AI
   - 以上内容由 GitHub 公开 README 自动摘取和归纳，适合作为快速了解入口，深入实现仍以仓库源码和文档为准。
 
 ```mermaid
 flowchart LR
-    User[用户需求] --> Interface[应用入口]
-    Interface --> Orchestrator[AI 编排层]
-    Orchestrator --> Model[LLM / 模型能力]
-    Orchestrator --> Data[领域数据 / 上下文]
-    Orchestrator --> Tools[工具与自动化流程]
-    Model --> Result[候选结果]
+    User[用户 / AI 编程助手] --> Client[Agent Client]
+    Client --> Protocol[MCP 协议层]
+    Protocol --> Server[ChromeDevTools/chrome-devtools-mcp]
+    Server --> Tools[工具接口 / Skills]
+    Server --> Index[代码索引 / 知识图谱]
+    Server --> Data[文件系统 / API / 数据源]
+    Tools --> Result[结构化结果]
+    Index --> Result
     Data --> Result
-    Tools --> Result
-    Result --> Review[校验 / 观测 / 反馈]
-    Review --> Output[可交付结果]
+    Result --> Client
+    Client --> Answer[生成回答 / 执行动作]
 ```
 
-## 5. [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl)
+## 4. [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents)
 
 - 语言：TypeScript
-- Stars：216,218
-- 主题：ai, ai-agents, ai-crawler, ai-scraping, ai-search, crawler, data-extraction, html-to-markdown, llm, markdown, scraper, scraping, web-crawler, web-data, web-data-extraction, web-scraper, web-scraping, web-search, webscraping
+- Stars：124,751
+- 主题：agent, finance, llm, multiagent, trading
 - Star 趋势：
 
-![firecrawl/firecrawl Star History](https://api.star-history.com/svg?repos=firecrawl%2Ffirecrawl&type=Date)
+![TauricResearch/TradingAgents Star History](https://api.star-history.com/svg?repos=TauricResearch%2FTradingAgents&type=Date)
 
-- 作用 / 解决的问题：Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
+- 作用 / 解决的问题：TradingAgents: Towards Agentic Finance Research
 - 适用场景：
   - 适合快速评估 GitHub AI 热榜中新出现或重新升温的技术方向，因为该仓库已获得短期社区关注。
   - 适合多步骤自动化、工具调用和复杂任务编排场景，因为 Agent 模式能把规划、执行、观察和修正串起来。
 - 架构思想：
   - 它成为热榜的核心原因通常不是单点功能，而是把模型能力、工具、数据和工作流组织成更容易落地的工程结构。
-  - 当前 Stars 为 216,218，说明它不只是概念验证，还积累了可观的社区验证和传播势能。
-  - 相比只提供单一脚本的仓库，它用 ai, ai-agents, ai-crawler, ai-scraping, ai-search, crawler, data-extraction, html-to-markdown, llm, markdown, scraper, scraping, web-crawler, web-data, web-data-extraction, web-scraper, web-scraping, web-search, webscraping 等 topics 明确了能力边界，更容易被目标用户检索和采用。
+  - 当前 Stars 为 124,751，说明它不只是概念验证，还积累了可观的社区验证和传播势能。
+  - 相比只提供单一脚本的仓库，它用 agent, finance, llm, multiagent, trading 等 topics 明确了能力边界，更容易被目标用户检索和采用。
   - 使用 TypeScript 作为主要实现语言，降低了对应生态开发者集成、扩展和二次开发的成本。
   - 它的稀缺性在于把热门 AI 能力包装成可运行、可组合、可观察的工程入口，而不是停留在论文、提示词或孤立 Demo。
 - 原理 / 实现思路：
-  - Knowledge infrastructure to make your agents smarter.
-  - Firecrawl connects your agents to the web, and to [Alexandria](#alexandria), our library of everything else. On the web, your agent can search, read any page and act on it. In Alexandria, it calls data providers for company filings, court records, research pap...
-  - You can use Firecrawl three ways. This repo holds the code for Firecrawl Local and the self-hosted server, along with SDKs that work with all three.
+  - \| Provider                                        \| Needs                                      \|
+  - \| OpenAI, Anthropic, Google, DeepSeek, OpenRouter \| their API key                              \|
+  - \| Self-hosted models (vLLM, Ollama)               \| its address and model                      \|
   - 以上内容由 GitHub 公开 README 自动摘取和归纳，适合作为快速了解入口，深入实现仍以仓库源码和文档为准。
 
 ```mermaid
